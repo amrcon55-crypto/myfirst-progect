@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore - Buy Games & Accessories Online</title>
+    <link rel="stylesheet" href="style.css">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">GameStore</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="search-cart">
+            <input type="text" placeholder="Search games...">
+            <button id="cart-btn">Cart (0)</button>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to GameStore</h1>
+        <p>Discover the best games and accessories for all ages.</p>
+        <button>Shop Now</button>
+    </section>
+
+    <section id="categories" class="categories">
+        <h2>Game Categories</h2>
+        <div class="category-grid">
+            <div class="category" onclick="showCategory('children')">
+                <img src="images/children-games.jpg" alt="Children's Games">
+                <h3>Children's Games</h3>
+                <p>Fun and educational games for kids.</p>
+            </div>
+            <div class="category" onclick="showCategory('action')">
+                <img src="images/action-games.jpg" alt="Action Games">
+                <h3>Action Games</h3>
+                <p>Thrilling adventures and shooters.</p>
+            </div>
+            <div class="category" onclick="showCategory('puzzle')">
+                <img src="images/puzzle-games.jpg" alt="Puzzle Games">
+                <h3>Puzzle Games</h3>
+                <p>Brain-teasing challenges.</p>
+            </div>
+            <div class="category" onclick="showCategory('strategy')">
+                <img src="images/strategy-games.jpg" alt="Strategy Games">
+                <h3>Strategy Games</h3>
+                <p>Think and conquer.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Featured Games</h2>
+        <div class="product-grid">
+            <!-- Sample products; repeat for more -->
+            <div class="product">
+                <img src="images/game1.jpg" alt="Sample Game">
+                <h3>Fun Kids Adventure</h3>
+                <p>$19.99</p>
+                <button onclick="addToCart('Fun Kids Adventure', 19.99)">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="images/game2.jpg" alt="Sample Game">
+                <h3>Action Hero Quest</h3>
+                <p>$29.99</p>
+                <button onclick="addToCart('Action Hero Quest', 29.99)">Add to Cart</button>
+            </div>
+            <!-- Add more products here -->
+        </div>
+    </section>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <ul id="cart-items"></ul>
+            <p>Total: $<span id="total">0</span></p>
+            <button id="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 GameStore. All rights reserved.</p>
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+        </ul>
+    </footer>
+<script src="main.js"></script>
+ </body>
+</html>
